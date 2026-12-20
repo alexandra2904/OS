@@ -1,0 +1,8 @@
+.DS_Store
+.vscode/
+build/
+build-tsan/
+http_proxy
+http_proxy_tsan
+*.o
+*.d
